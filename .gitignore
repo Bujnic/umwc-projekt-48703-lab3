@@ -1,0 +1,9 @@
+# Ignoruj pliki stanu Terraform
+*.tfstate
+*.tfstate.backup
+
+# Ignoruj folder z pobranymi providerami
+.terraform/
+
+# Ignoruj plik blokady providerów
+.terraform.lock.hcl
